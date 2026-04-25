@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "sage-pm@pmg-marketplace": true
+  },
+  "extraKnownMarketplaces": {
+    "pmg-marketplace": {
+      "source": {
+        "source": "file",
+        "path": "./.claude-plugin/marketplace.json"
+      }
+    }
+  }
+}

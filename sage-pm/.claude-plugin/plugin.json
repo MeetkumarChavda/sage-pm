@@ -1,0 +1,7 @@
+{
+  "name": "sage-pm",
+  "version": "0.1.0",
+  "description": "Sage PM — intelligent 6-phase artifact pipeline for spec-grade SaaS product management",
+  "author": { "name": "PMG Team" },
+  "keywords": ["product-management", "prd", "user-stories", "epics", "features", "saas", "pipeline"]
+}

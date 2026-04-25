@@ -1,0 +1,16 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/npm/@anthropic-ai/claude-code@latest/marketplace-schema.json",
+  "name": "pmg-marketplace",
+  "version": "1.0.0",
+  "owner": {
+    "name": "PMG Team"
+  },
+  "plugins": [
+    {
+      "name": "sage-pm",
+      "source": "./sage-pm",
+      "description": "Sage PM — intelligent 6-phase artifact pipeline for spec-grade SaaS product management",
+      "category": "productivity"
+    }
+  ]
+}
